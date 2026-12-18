@@ -1,0 +1,101 @@
+# =========================
+# ForgeAI - Git ignore rules
+# =========================
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+secrets.json
+secrets.*.json
+*.pem
+*.key
+*.p12
+*.pfx
+service-account*.json
+supabase-service-role*
+credentials.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+build/
+dist/
+.eggs/
+*.egg-info/
+.wheels/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+venv/
+.venv/
+env/
+ENV/
+
+# Local databases and runtime files
+*.sqlite
+*.sqlite3
+*.db
+*.log
+logs/
+tmp/
+temp/
+
+# Uploaded/private documents and generated data
+uploads/
+private_uploads/
+storage/
+chroma/
+vector_store/
+faiss_index/
+*.faiss
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.safetensors
+# Keep intentionally committed demo data if desired; remove these patterns
+# or add explicit ! negation rules for the synthetic demo documents.
+data/private/
+data/uploads/
+
+# Node / React / Vite
+node_modules/
+dist/
+.vite/
+.cache/
+coverage/
+.npm/
+.pnpm-store/
+*.tsbuildinfo
+
+# Frontend local environment files
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Backend local environment files
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test / tooling
+.playwright/
+test-results/

@@ -1,0 +1,11 @@
+part_id,part_name,category,manufacturer_code,supplier,stock_quantity,unit_price,currency,lead_time_days,availability
+SP-1001,Hydraulic Filter Element,Hydraulics,HF-22,Mariner Components Ltd,18,42.5,USD,12,Available
+SP-1002,Fuel Injector Nozzle,Engine,FI-08,Oceanic Engine Supplies,6,185.0,USD,21,Limited
+SP-1003,Marine LED Navigation Lamp,Electrical,NL-5,HarborTech Trading,25,63.75,USD,8,Available
+SP-1004,Impeller Assembly,Pumps,IA-14,Mariner Components Ltd,4,320.0,USD,30,Limited
+SP-1005,Gasket Set,Engine,GS-31,Oceanic Engine Supplies,40,27.9,USD,10,Available
+SP-1006,Pressure Gauge 0-16 bar,Instrumentation,PG-16,HarborTech Trading,9,54.0,USD,14,Available
+SP-1007,Cooling Water Pump Seal,Pumps,PS-09,Mariner Components Ltd,0,96.0,USD,28,Out of stock
+SP-1008,Emergency Battery 12V,Electrical,EB-12,HarborTech Trading,15,88.0,USD,7,Available
+SP-1009,Air Compressor Belt,Engine,ACB-4,Oceanic Engine Supplies,32,19.5,USD,9,Available
+SP-1010,Ballast Valve Actuator,Valves,BVA-2,Mariner Components Ltd,3,740.0,USD,35,Limited
